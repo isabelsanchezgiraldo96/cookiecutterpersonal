@@ -1,0 +1,5 @@
+{ "project_name": "Ensayando",
+   "author_name": "Isabel",
+   "python_version": "3.8",
+   "license": ["MIT", "GPL","Apache"]
+}

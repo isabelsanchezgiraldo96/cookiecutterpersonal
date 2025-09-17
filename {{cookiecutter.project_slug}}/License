@@ -1,0 +1,13 @@
+{%if cookiecutter.license == "MIT"%}
+MIT license
+cprying {{cookiecutter.author_name}}
+
+{%elif cookiecutter.license == "GPL"%}
+GPL license
+cprying {{cookiecutter.author_name}}
+
+{%elif cookiecutter.license == "Apache"%}
+Apache license
+cprying {{cookiecutter.author_name}}
+
+{%endif%}
